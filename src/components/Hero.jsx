@@ -4,7 +4,7 @@ import { profile, stats } from "../data/content";
 const lines = [
   "const dev = await find('frontend', { years: 3, location: 'Mumbai' });",
   "dev.stack = ['Angular', 'TypeScript', 'RxJS', 'NgRx'];",
-  "dev.shipped.push('Jio Hotstar Matrix — 80M+ concurrent viewers');",
+  "dev.shipped.push('Jio Hotstar Matrix, 80M+ concurrent viewers');",
   "export default dev;",
 ];
 
@@ -27,10 +27,14 @@ export default function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.1 }}
-          className="font-display text-4xl sm:text-6xl lg:text-7xl font-semibold leading-[1.05] tracking-tight max-w-3xl"
+          className="font-display tracking-tight max-w-3xl"
         >
-          {profile.name}, building interfaces that{" "}
-          <span className="text-gradient">hold up under real traffic.</span>
+          <span className="block text-4xl sm:text-6xl lg:text-7xl font-semibold leading-[1.05]">
+            {profile.name}
+          </span>
+          <span className="mt-3 block text-xl sm:text-2xl lg:text-3xl font-medium leading-snug text-gradient">
+            building interfaces that hold up under real traffic.
+          </span>
         </motion.h1>
 
         <motion.p

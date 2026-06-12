@@ -16,7 +16,7 @@ export default function About() {
             Three years of shipping things that can't afford to break.
           </h2>
           <p className="mt-6 text-muted leading-relaxed">
-            I started out fixing form validations and DOM quirks in vanilla JS — that habit of
+            I started out fixing form validations and DOM quirks in vanilla JS, that habit of
             understanding what's actually happening under a framework never left. Today most of my
             work is Angular at enterprise scale: dashboards that update in real time, state that
             stays predictable under load, and renders that don't jank when the data won't stop
@@ -24,7 +24,7 @@ export default function About() {
           </p>
           <p className="mt-4 text-muted leading-relaxed">
             Outside of production code, I spend time in design tools shaping the systems that make
-            UI decisions consistent, and I lean on AI tooling — Copilot, Cursor, Claude — to move
+            UI decisions consistent, and I lean on AI tooling, Copilot, Cursor, Claude, to move
             faster without losing the details that make an interface feel considered.
           </p>
         </motion.div>

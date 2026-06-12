@@ -6,6 +6,7 @@ import Skills from "./components/Skills";
 import Experience from "./components/Experience";
 import Projects from "./components/Projects";
 import Game from "./components/Game";
+import Resume from "./components/Resume";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 
@@ -13,7 +14,7 @@ function App() {
   return (
     <div className="min-h-screen bg-ink text-paper font-body antialiased">
       <Navbar />
-      <ResumePuller resumeHref="/resume.pdf" />
+      <ResumePuller />
       <main>
         <Hero />
         <About />
@@ -21,6 +22,7 @@ function App() {
         <Experience />
         <Projects />
         <Game />
+        <Resume />
         <Contact />
       </main>
       <Footer />

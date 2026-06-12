@@ -3,12 +3,11 @@ export const profile = {
   role: "Frontend Developer",
   location: "Navi Mumbai, India",
   email: "simrankaursaggu2000@gmail.com",
-  phone: "+91-8369219072",
   github: "https://github.com/",
   linkedin: "https://linkedin.com/",
   tagline: "I build interfaces that hold up under real traffic.",
   summary:
-    "Frontend developer with 3+ years building scalable, high-performance web apps in Angular and TypeScript — from enterprise dashboards to streaming platforms handling 80M+ concurrent viewers. I care about the milliseconds: render performance, state management, and interfaces that stay smooth when everything else is on fire.",
+    "Frontend developer with 3+ years building scalable, high-performance web apps in Angular and TypeScript, from enterprise dashboards to streaming platforms handling 80M+ concurrent viewers. I care about the milliseconds, render performance, state management, and interfaces that stay smooth when everything else is on fire.",
 };
 
 export const stats = [
@@ -57,12 +56,12 @@ export const experience = [
   {
     company: "Reliance Jio",
     role: "Software Developer",
-    period: "Oct 2023 — Present",
+    period: "Oct 2023 to Present",
     points: [
       "Led frontend development using Angular and TypeScript, building scalable UI architecture for enterprise-grade applications.",
       "Developed reusable, modular UI components, improving development efficiency and consistency across applications.",
       "Built responsive dashboards and interactive interfaces, improving user experience and operational efficiency by 40%.",
-      "Optimized frontend performance with lazy loading, code splitting, and efficient rendering — cutting page load time significantly.",
+      "Optimized frontend performance with lazy loading, code splitting, and efficient rendering, cutting page load time significantly.",
       "Implemented state management with RxJS and NgRx to handle complex, high-frequency data flows.",
       "Integrated frontend apps with REST APIs for seamless data flow and smooth interactions.",
     ],
@@ -70,7 +69,7 @@ export const experience = [
   {
     company: "Two Waits",
     role: "Software Developer Intern",
-    period: "Dec 2021 — Apr 2022",
+    period: "Dec 2021 to Apr 2022",
     points: [
       "Worked on frontend features and API integration, improving UI responsiveness and contributing to scalable web applications.",
     ],
@@ -109,7 +108,7 @@ export const education = {
   location: "Kanpur, India",
   degree: "B.Tech in Computer Science Engineering",
   gpa: "8.8",
-  period: "2019 — 2023",
+  period: "2019 to 2023",
 };
 
 export const achievements = [
@@ -120,7 +119,7 @@ export const achievements = [
   "Goldman Sachs Virtual Programme certificate",
 ];
 
-// Tech logos used in the matching game — emoji-free, rendered as styled tags
+// Tech logos used in the matching game, rendered as styled tags
 export const gameTech = [
   "Angular", "TypeScript", "RxJS", "NgRx",
   "React", "Docker", "MongoDB", "AWS",

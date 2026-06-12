@@ -64,7 +64,7 @@ export default function Game() {
 
   return (
     <section id="play" className="px-6 sm:px-10 py-24 border-t border-line">
-      <div className="mx-auto max-w-4xl">
+      <div className="mx-auto max-w-2xl">
         <motion.p
           initial={{ opacity: 0, y: 10 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -83,13 +83,13 @@ export default function Game() {
           Match the stack
         </motion.h2>
         <p className="text-muted mb-8 max-w-lg text-sm leading-relaxed">
-          Flip the cards and pair up the tools. Fewest moves wins — your best score is saved
+          Flip the cards and pair up the tools. Fewest moves wins, and your best score is saved
           locally so you can come back and beat it.
         </p>
 
         <div className="flex items-center gap-6 mb-6 font-mono text-xs uppercase tracking-widest text-muted">
           <span>Moves: <span className="text-paper">{moves}</span></span>
-          <span>Best: <span className="text-paper">{best ?? "—"}</span></span>
+          <span>Best: <span className="text-paper">{best ?? "-"}</span></span>
           <button
             onClick={reset}
             className="ml-auto rounded-full border border-line px-4 py-1.5 hover:border-cyan hover:text-cyan transition-colors"
@@ -98,7 +98,7 @@ export default function Game() {
           </button>
         </div>
 
-        <div className="grid grid-cols-4 gap-3 sm:gap-4">
+        <div className="grid grid-cols-4 gap-2 sm:gap-3 max-w-md mx-auto">
           {deck.map((card, i) => {
             const isFlipped = flipped.includes(i) || matched.includes(i);
             const isMatched = matched.includes(i);
@@ -126,7 +126,7 @@ export default function Game() {
                         : "border-amber/40 bg-amber/10 text-amber"
                     }`}
                   >
-                    <span className="font-mono text-xs sm:text-sm font-medium">{card.label}</span>
+                    <span className="font-mono text-[10px] sm:text-xs font-medium leading-tight">{card.label}</span>
                   </div>
                 </motion.div>
               </button>

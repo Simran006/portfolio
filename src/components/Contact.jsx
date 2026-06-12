@@ -36,12 +36,6 @@ export default function Contact() {
           >
             {profile.email}
           </a>
-          <a
-            href={`tel:${profile.phone}`}
-            className="inline-flex items-center rounded-full border border-line px-6 py-3 font-display font-medium text-sm hover:border-cyan hover:text-cyan transition-colors"
-          >
-            {profile.phone}
-          </a>
         </motion.div>
 
         <motion.div
